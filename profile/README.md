@@ -42,13 +42,6 @@
    11    核心团队  ·  40 贡献者
 ```
 
-### 开源项目
-
-- **[iflink-website](https://github.com/IF-Link-Tech-Team/iflink-website)** — 社区官网 [iflink.tech](https://iflink.tech/)
-- **[iflink-cummunity](https://github.com/IF-Link-Tech-Team/iflink-cummunity)** — 社区主页项目
-- **[ifland-system](https://github.com/IF-Link-Tech-Team/ifland-system)** — 黑客松现场协同与展示系统
-- **[ifland](https://github.com/IF-Link-Tech-Team/ifland)** — IF.Land S01 现场系统(已归档)
-
 ---
 
 <div align="center">
