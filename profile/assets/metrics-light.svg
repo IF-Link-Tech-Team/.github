@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="IF.Link 社区数据：1000+ 社区成员，400+ Workshop 参与者，72 IF.Land S01 建设者，22 校内参与学院，14 校外参与城市，11 核心团队与 40 贡献者">
+  <rect x="1" y="1" width="1198" height="130" rx="16" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.10" stroke-width="1" />
+
+  <!-- Subtle vertical dividers -->
+  <g stroke="#0f172a" stroke-opacity="0.09" stroke-width="1">
+    <line x1="200" y1="26" x2="200" y2="106" />
+    <line x1="400" y1="26" x2="400" y2="106" />
+    <line x1="600" y1="26" x2="600" y2="106" />
+    <line x1="800" y1="26" x2="800" y2="106" />
+    <line x1="1000" y1="26" x2="1000" y2="106" />
+  </g>
+
+  <!-- Accent bar above lead metric -->
+  <rect x="82" y="1" width="36" height="3" rx="1.5" fill="#15803d" />
+
+  <!-- Numbers -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1">
+    <text x="100" y="66" fill="#15803d">1000+</text>
+    <text x="300" y="66" fill="#0f172a">400+</text>
+    <text x="500" y="66" fill="#0f172a">72</text>
+    <text x="700" y="66" fill="#0f172a">22</text>
+    <text x="900" y="66" fill="#0f172a">14</text>
+    <text x="1100" y="66" fill="#0f172a">11 / 40</text>
+  </g>
+
+  <!-- Labels -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#475569">
+    <text x="100" y="98">社区成员</text>
+    <text x="300" y="98">Workshop 参与者</text>
+    <text x="500" y="98">IF.Land S01 建设者</text>
+    <text x="700" y="98">校内参与学院</text>
+    <text x="900" y="98">校外参与城市</text>
+    <text x="1100" y="98">核心团队 · 贡献者</text>
+  </g>
+</svg>
